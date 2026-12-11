@@ -294,14 +294,13 @@ body.research-detail{background:linear-gradient(180deg,#f8fafc 0%,#f1f5f9 100%)}
 /* Research index — full-width entry cards */
 .research-list{display:flex;flex-direction:column;gap:28px}
 .research-entry{
-  display:grid;grid-template-columns:minmax(240px,36%) 1fr;
+  display:grid;grid-template-columns:1fr;
   overflow:hidden;border:1px solid var(--slate-200);
   box-shadow:var(--shadow-md);
 }
-@media (max-width:800px){.research-entry{grid-template-columns:1fr}}
-.research-entry-media{position:relative;min-height:220px;background:var(--slate-100)}
-.research-entry-media img{width:100%;height:100%;object-fit:cover;display:block;min-height:220px}
-.research-entry-media .image-grad{position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(15,23,42,.35))}
+.research-entry-media{position:relative;background:var(--slate-100)}
+.research-entry-media img{width:100%;height:auto;display:block}
+.research-entry-media .image-grad{display:none}
 .research-entry-body{padding:28px 28px 24px}
 .research-entry-meta{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--emerald-700);margin-bottom:8px}
 .research-entry-body .h2{font-size:clamp(22px,2.5vw,28px);margin:0 0 10px}
@@ -313,6 +312,18 @@ body.research-detail{background:linear-gradient(180deg,#f8fafc 0%,#f1f5f9 100%)}
 }
 .research-focus{font-size:14px;color:var(--slate-600);margin:0 0 18px;padding:12px 14px;background:var(--slate-100);border-radius:var(--radius-md);border-left:3px solid var(--emerald-500)}
 .research-entry-actions{display:flex;gap:10px;flex-wrap:wrap}
+/* Wide screens: whole image beside the title and summary, details full width below */
+@media (min-width:1100px){
+  .research-entry{grid-template-columns:52% 1fr;grid-template-rows:auto auto 1fr auto auto auto}
+  .research-entry-media{grid-column:1;grid-row:1 / 4;align-self:start}
+  .research-entry-body{display:contents}
+  .research-entry-meta,.research-entry-body .h2,.research-entry-body .lead{grid-column:2;margin-left:28px;margin-right:28px}
+  .research-entry-meta{margin-top:26px}
+  .research-entry-body .lead{margin-bottom:22px}
+  .research-stats-row,.research-entry-body .research-focus,.research-entry-actions{grid-column:1 / -1;margin-left:28px;margin-right:28px}
+  .research-stats-row{margin-top:22px}
+  .research-entry-actions{margin-bottom:26px}
+}
 
 /* About page visual */
 .about-visual{position:relative;overflow:hidden;aspect-ratio:16/10;background:#0f172a}
