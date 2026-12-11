@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Four countries: United States, United Kingdom, France, Germany">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <text x="400" y="155" font-size="19" font-weight="700" letter-spacing="1.5" fill="#34d399">PROTEST COUNTS · 1,244 AREAS</text>
+    <g fill="rgba(16,185,129,0.10)" stroke="#10b981" stroke-width="2">
+      <rect x="185" y="180" width="205" height="120" rx="14"/>
+      <rect x="410" y="180" width="205" height="120" rx="14"/>
+      <rect x="185" y="320" width="205" height="120" rx="14"/>
+      <rect x="410" y="320" width="205" height="120" rx="14"/>
+    </g>
+    <g fill="#f1f5f9" font-size="52" font-weight="700">
+      <text x="287" y="252">US</text>
+      <text x="512" y="252">UK</text>
+      <text x="287" y="392">FR</text>
+      <text x="512" y="392">DE</text>
+    </g>
+    <g fill="#94a3b8" font-size="17">
+      <text x="287" y="280">United States</text>
+      <text x="512" y="280">United Kingdom</text>
+      <text x="287" y="420">France</text>
+      <text x="512" y="420">Germany</text>
+    </g>
+    <text x="400" y="478" font-size="19" fill="#cbd5e1">Pre-registered forecast tests</text>
+  </g>
+</svg>
