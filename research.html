@@ -63,10 +63,10 @@
 <main>
   <section class="research-hero">
     <div class="container center">
-      <span class="research-kicker"><svg width="14" height="14"><use href="#i-layers"/></svg> Independent research applications</span>
-      <h1 class="h1">Geospatial research &amp; applications</h1>
+      <span class="research-kicker"><svg width="14" height="14"><use href="#i-layers"/></svg> Data science for cities</span>
+      <h1 class="h1">Research</h1>
       <p class="lead" style="margin-inline:auto">
-        Selected projects that pair runnable software with documented methods — papers where available, plus independent research applications without a formal PDF yet.
+        I study whether the evidence cities use to plan streets and transport stays valid over the years, and how well traffic and other urban activity can be forecast. Each project has a short summary, with the paper, code and live app where they are public.
       </p>
       <div class="research-hero-actions justify-center">
         <a href="projects.html" class="btn btn-outline">← All projects</a>
@@ -77,7 +77,6 @@
 
   <section class="section">
     <div class="container research-list">
-
       <article class="card research-entry">
         <div class="research-entry-media">
           <img src="./research/zurich-cycling-weather/thumbs/fig-app-map.webp" srcset="./research/zurich-cycling-weather/thumbs/fig-app-map.webp 960w, ./research/zurich-cycling-weather/thumbs/fig-app-map-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Zurich cycling and weather web app" loading="lazy" decoding="async"/>
@@ -86,7 +85,7 @@
         <div class="research-entry-body">
           <div class="research-entry-meta">Transport · Causal design · Forecasting</div>
           <h2 class="h2">Zurich: cycling and weather</h2>
-          <p class="lead">Fifteen years of open bicycle, pedestrian and car counts from Zurich (2011–2026): a wet day removed 33% of daytime cyclists in 2011–2014 and 29% in 2022–2026, while walking showed no such change and car traffic does not rise on wet days.</p>
+          <p class="lead">Fifteen years of open bicycle, pedestrian and car counts from Zurich (2011–2026): a wet day removed 33% of daytime cyclists in 2011–2014 and 29% in 2022–2026, while walking showed no such change and car traffic did not rise on wet days.</p>
           <div class="research-stats-row">
             <span class="research-stat-pill">Paper under review · Transportation Research Part A</span>
             <span class="research-stat-pill">Analysis plans fixed in advance</span>
@@ -99,122 +98,6 @@
             <a href="https://suadarzimanli.github.io/zurich-cycling-weather/" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Open live app</a>
             <a href="https://github.com/suadarzimanli/zurich-cycling-weather" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
             <a href="https://github.com/suadarzimanli/zurich-cycling-weather/blob/main/paper_drift/main.pdf" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Working paper (PDF)</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card research-entry">
-        <div class="research-entry-media">
-          <img src="./research/protest-four-countries/thumbs/fig-app-guess.webp" alt="Research app map of forecast misses by US metropolitan area, Crowd Counting Consortium data" loading="lazy" decoding="async"/>
-          <div class="image-grad"></div>
-        </div>
-        <div class="research-entry-body">
-          <div class="research-entry-meta">Political events · Forecast evaluation · Pre-registered</div>
-          <h2 class="h2">Forecasting reported protest in four countries</h2>
-          <p class="lead">Monthly counts of peaceful protest in 1,244 labour-market areas of the United States, the United Kingdom, France and Germany, from the Crowd Counting Consortium and ACLED. A blend of last month's count and the mean of the past thirteen months beat last month alone in every country, by about 8% on average, and held up in pre-registered tests on later months, most clearly in the United States. Unemployment and elections did not improve the forecasts.</p>
-          <div class="research-stats-row">
-            <span class="research-stat-pill">Paper under review · Journal of Peace Research</span>
-            <span class="research-stat-pill">Tests pre-registered on OSF</span>
-            <span class="research-stat-pill">Extends GEOINT Crisis Zones (Poland)</span>
-          </div>
-          <p class="research-focus"><strong>Research focus:</strong> How much of next month's reported protest in a place can be forecast, and from what. Whether unemployment and the election calendar add anything to a place's own history, and whether peaceful protest marks where violent demonstrations are more likely.</p>
-          <div class="research-entry-actions">
-            <a href="project-protest-four-countries.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
-            <a href="project-geoint.html" class="btn btn-outline">Earlier work: Poland</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card research-entry">
-        <div class="research-entry-media">
-          <img src="./research/wars-in-all-world/thumbs/WarsinWorld5.webp" srcset="./research/wars-in-all-world/thumbs/WarsinWorld5.webp 960w, ./research/wars-in-all-world/thumbs/WarsinWorld5-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Wars In All World research atlas globe" loading="lazy" decoding="async"/>
-          <div class="image-grad"></div>
-        </div>
-        <div class="research-entry-body">
-          <div class="research-entry-meta">Historical conflict · Multi-source ETL · Web GIS</div>
-          <h2 class="h2">Wars In All World</h2>
-          <p class="lead">Interactive research atlas of recorded wars — Map, Globe, and Numbers views over geocoded records from HCED, Correlates of War, War Atlas, and UCDP GED.</p>
-          <div class="research-stats-row">
-            <span class="research-stat-pill">Python ETL</span>
-            <span class="research-stat-pill">Leaflet + Cesium</span>
-            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24401841" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
-          </div>
-          <p class="research-focus"><strong>Research focus:</strong> How filtering, era windows, and spatial coverage tiers change what a conflict atlas appears to show, and how to mark the gaps where the sources have no battle geography.</p>
-          <div class="research-entry-actions">
-            <a href="project-wars-in-all-world.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
-            <a href="https://suadarzimanli.github.io/WarsInAllWorld/" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Open live app</a>
-            <a href="https://github.com/suadarzimanli/WarsInAllWorld" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card research-entry">
-        <div class="research-entry-media">
-          <img src="./research/zurich-trees/thumbs/fig-map-overview.webp" srcset="./research/zurich-trees/thumbs/fig-map-overview.webp 1200w, ./research/zurich-trees/thumbs/fig-map-overview-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Map of Zürich with the full Baumkataster tree layer and service request pins coloured by phase" loading="lazy" decoding="async"/>
-          <div class="image-grad"></div>
-        </div>
-        <div class="research-entry-body">
-          <div class="research-entry-meta">Urban forestry · Municipal SR research · Open data</div>
-          <h2 class="h2">Zürich Trees (municipal SR research)</h2>
-          <p class="lead">A design study and city-wide analysis: resident reports anchored to one tree in the City of Zürich open Baumkataster, kept as one service request from intake to closure, with public tracking that never shows who reported.</p>
-          <div class="research-stats-row">
-            <span class="research-stat-pill">81,403 trees analysed</span>
-            <span class="research-stat-pill">Public tracking</span>
-            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24405300" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
-          </div>
-          <p class="research-focus"><strong>Research focus:</strong> How much location ambiguity tree-anchored map intake removes compared with address-only reports, and which map-selection rule stays reliable when taps are imprecise.</p>
-          <div class="research-entry-actions">
-            <a href="project-zurich-trees.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
-            <a href="https://github.com/suadarzimanli/zurich-tree-management/blob/main/paper/zurich-tree-management.pdf" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Paper (PDF)</a>
-            <a href="https://github.com/suadarzimanli/zurich-tree-management" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card research-entry">
-        <div class="research-entry-media">
-          <img src="./research/geoint/thumbs/fig-forecast-panel.webp" srcset="./research/geoint/thumbs/fig-forecast-panel.webp 1200w, ./research/geoint/thumbs/fig-forecast-panel-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Crisis Zones forecast panel with each county's next-month expectation and the method's accuracy next to baselines" loading="lazy" decoding="async"/>
-          <div class="image-grad"></div>
-        </div>
-        <div class="research-entry-body">
-          <div class="research-entry-meta">GEOINT · Forecasting · ASP.NET Core</div>
-          <h2 class="h2">GEOINT Crisis Zones</h2>
-          <p class="lead">A web GIS for 7,794 ACLED protest and political violence events in Poland (2020–2024) — overview to single event, on desktop and phone — with a transparent county forecast and an evaluation of eight forecasting methods.</p>
-          <div class="research-stats-row">
-            <span class="research-stat-pill">7,794 events</span>
-            <span class="research-stat-pill">8 methods compared</span>
-            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24417729" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
-          </div>
-          <p class="research-focus"><strong>Research focus:</strong> Whether a transparent moving-average forecast holds up against learned models for sparse county-month event counts — and how much the evaluation design itself changes the answer.</p>
-          <div class="research-entry-actions">
-            <a href="project-geoint.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
-            <a href="https://github.com/suadarzimanli/geoint-crisis-zones/blob/main/paper/geoint-crisis-zones.pdf" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Paper (PDF)</a>
-            <a href="https://github.com/suadarzimanli/geoint-crisis-zones" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card research-entry">
-        <div class="research-entry-media">
-          <img src="./research/water-leak/thumbs/fig-dashboard-overview.webp" srcset="./research/water-leak/thumbs/fig-dashboard-overview.webp 960w, ./research/water-leak/thumbs/fig-dashboard-overview-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Water leak monitoring dashboard" loading="lazy" decoding="async"/>
-          <div class="image-grad"></div>
-        </div>
-        <div class="research-entry-body">
-          <div class="research-entry-meta">Infrastructure GIS · Operator workflow · ML</div>
-          <h2 class="h2">Water Leak Monitoring Dashboard</h2>
-          <p class="lead">A teaching dashboard and simulation study on leak alarms: with every detector held to the same rate of wasted crew trips, a context check using only what an operator knows lifts leaks caught from 83–90% to 97% and leak water saved from 86–88% to 93%.</p>
-          <div class="research-stats-row">
-            <span class="research-stat-pill">40 simulated networks</span>
-            <span class="research-stat-pill">93% leak water saved</span>
-            <span class="research-stat-pill">Paper + code public</span>
-            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24421627" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
-          </div>
-          <p class="research-focus"><strong>Research focus:</strong> Comparing leak detectors at the same false-alert budget by leaks caught and water saved, and showing that what an operator knows — the schedule and the weather — matters more than the choice of detector.</p>
-          <div class="research-entry-actions">
-            <a href="project-water-leak.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
-            <a href="https://suadarzimanli.github.io/water-leak-monitoring-dashboard/" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Open live app</a>
-            <a href="https://github.com/suadarzimanli/water-leak-monitoring-dashboard/blob/main/paper/urban-leak-monitoring.pdf" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Paper (PDF)</a>
-            <a href="https://github.com/suadarzimanli/water-leak-monitoring-dashboard" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
           </div>
         </div>
       </article>
@@ -271,6 +154,123 @@
 
       <article class="card research-entry">
         <div class="research-entry-media">
+          <img src="./research/protest-four-countries/thumbs/fig-app-guess.webp" alt="Research app map of forecast misses by US metropolitan area, Crowd Counting Consortium data" loading="lazy" decoding="async"/>
+          <div class="image-grad"></div>
+        </div>
+        <div class="research-entry-body">
+          <div class="research-entry-meta">Political events · Forecast evaluation · Pre-registered</div>
+          <h2 class="h2">Forecasting reported protest in four countries</h2>
+          <p class="lead">Monthly counts of peaceful protest in 1,244 labour-market areas of the United States, the United Kingdom, France and Germany, from the Crowd Counting Consortium and ACLED. A blend of last month's count and the mean of the past thirteen months beat last month alone in every country, by about 8% on average, and held up in pre-registered tests on later months, most clearly in the United States. Unemployment and elections did not improve the forecasts.</p>
+          <div class="research-stats-row">
+            <span class="research-stat-pill">Paper under review · Journal of Peace Research</span>
+            <span class="research-stat-pill">Tests pre-registered on OSF</span>
+            <span class="research-stat-pill">Related paper accepted · IEEE BigData 2026</span>
+            <span class="research-stat-pill">Extends GEOINT Crisis Zones (Poland)</span>
+          </div>
+          <p class="research-focus"><strong>Research focus:</strong> How much of next month's reported protest in a place can be forecast, and from what. Whether unemployment and the election calendar add anything to a place's own history, and whether peaceful protest marks where violent demonstrations are more likely.</p>
+          <div class="research-entry-actions">
+            <a href="project-protest-four-countries.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
+            <a href="project-geoint.html" class="btn btn-outline">Earlier work: Poland</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card research-entry">
+        <div class="research-entry-media">
+          <img src="./research/geoint/thumbs/fig-protocol.webp" srcset="./research/geoint/thumbs/fig-protocol.webp 1200w, ./research/geoint/thumbs/fig-protocol-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Bar chart: the same three forecasting methods under two evaluation designs" loading="lazy" decoding="async"/>
+          <div class="image-grad"></div>
+        </div>
+        <div class="research-entry-body">
+          <div class="research-entry-meta">GEOINT · Forecasting · ASP.NET Core</div>
+          <h2 class="h2">GEOINT Crisis Zones</h2>
+          <p class="lead">A web GIS for 7,794 ACLED protest and political violence events in Poland (2020–2024) — overview to single event, on desktop and phone — with a transparent county forecast and an evaluation of eight forecasting methods.</p>
+          <div class="research-stats-row">
+            <span class="research-stat-pill">7,794 events</span>
+            <span class="research-stat-pill">8 methods compared</span>
+            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24417729" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
+          </div>
+          <p class="research-focus"><strong>Research focus:</strong> Whether a transparent moving-average forecast holds up against learned models for sparse county-month event counts — and how much the evaluation design itself changes the answer.</p>
+          <div class="research-entry-actions">
+            <a href="project-geoint.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
+            <a href="https://github.com/suadarzimanli/geoint-crisis-zones/blob/main/paper/geoint-crisis-zones.pdf" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Paper (PDF)</a>
+            <a href="https://github.com/suadarzimanli/geoint-crisis-zones" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card research-entry">
+        <div class="research-entry-media">
+          <img src="./research/water-leak/thumbs/fig-dashboard-overview.webp" srcset="./research/water-leak/thumbs/fig-dashboard-overview.webp 960w, ./research/water-leak/thumbs/fig-dashboard-overview-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Water leak monitoring dashboard" loading="lazy" decoding="async"/>
+          <div class="image-grad"></div>
+        </div>
+        <div class="research-entry-body">
+          <div class="research-entry-meta">Infrastructure GIS · Operator workflow · ML</div>
+          <h2 class="h2">Water Leak Monitoring Dashboard</h2>
+          <p class="lead">A teaching dashboard and simulation study on leak alarms: with every detector held to the same rate of wasted crew trips, a context check using only what an operator knows lifts leaks caught from 83–90% to 97% and leak water saved from 86–88% to 93%.</p>
+          <div class="research-stats-row">
+            <span class="research-stat-pill">40 simulated networks</span>
+            <span class="research-stat-pill">93% leak water saved</span>
+            <span class="research-stat-pill">Paper + code public</span>
+            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24421627" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
+          </div>
+          <p class="research-focus"><strong>Research focus:</strong> Comparing leak detectors at the same false-alert budget by leaks caught and water saved, and showing that what an operator knows — the schedule and the weather — matters more than the choice of detector.</p>
+          <div class="research-entry-actions">
+            <a href="project-water-leak.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
+            <a href="https://suadarzimanli.github.io/water-leak-monitoring-dashboard/" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Open live app</a>
+            <a href="https://github.com/suadarzimanli/water-leak-monitoring-dashboard/blob/main/paper/urban-leak-monitoring.pdf" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Paper (PDF)</a>
+            <a href="https://github.com/suadarzimanli/water-leak-monitoring-dashboard" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card research-entry">
+        <div class="research-entry-media">
+          <img src="./research/zurich-trees/thumbs/fig-map-overview.webp" srcset="./research/zurich-trees/thumbs/fig-map-overview.webp 1200w, ./research/zurich-trees/thumbs/fig-map-overview-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Map of Zürich with the full Baumkataster tree layer and service request pins coloured by phase" loading="lazy" decoding="async"/>
+          <div class="image-grad"></div>
+        </div>
+        <div class="research-entry-body">
+          <div class="research-entry-meta">Urban forestry · Municipal SR research · Open data</div>
+          <h2 class="h2">Zürich Trees (municipal SR research)</h2>
+          <p class="lead">A design study and city-wide analysis: resident reports anchored to one tree in the City of Zürich open Baumkataster, kept as one service request from intake to closure, with public tracking that never shows who reported.</p>
+          <div class="research-stats-row">
+            <span class="research-stat-pill">81,403 trees analysed</span>
+            <span class="research-stat-pill">Public tracking</span>
+            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24405300" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
+          </div>
+          <p class="research-focus"><strong>Research focus:</strong> How much location ambiguity tree-anchored map intake removes compared with address-only reports, and which map-selection rule stays reliable when taps are imprecise.</p>
+          <div class="research-entry-actions">
+            <a href="project-zurich-trees.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
+            <a href="https://github.com/suadarzimanli/zurich-tree-management/blob/main/paper/zurich-tree-management.pdf" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Paper (PDF)</a>
+            <a href="https://github.com/suadarzimanli/zurich-tree-management" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card research-entry">
+        <div class="research-entry-media">
+          <img src="./research/wars-in-all-world/thumbs/WarsinWorld5.webp" srcset="./research/wars-in-all-world/thumbs/WarsinWorld5.webp 960w, ./research/wars-in-all-world/thumbs/WarsinWorld5-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="Wars In All World research atlas globe" loading="lazy" decoding="async"/>
+          <div class="image-grad"></div>
+        </div>
+        <div class="research-entry-body">
+          <div class="research-entry-meta">Historical conflict · Multi-source ETL · Web GIS</div>
+          <h2 class="h2">Wars In All World</h2>
+          <p class="lead">Interactive research atlas of recorded wars — Map, Globe, and Numbers views over geocoded records from HCED, Correlates of War, War Atlas, and UCDP GED.</p>
+          <div class="research-stats-row">
+            <span class="research-stat-pill">Python ETL</span>
+            <span class="research-stat-pill">Leaflet + Cesium</span>
+            <a class="research-stat-pill" href="https://doi.org/10.5281/zenodo.24401841" target="_blank" rel="noopener" style="text-decoration:none">DOI · Zenodo</a>
+          </div>
+          <p class="research-focus"><strong>Research focus:</strong> How filtering, era windows, and spatial coverage tiers change what a conflict atlas appears to show, and how to mark the gaps where the sources have no battle geography.</p>
+          <div class="research-entry-actions">
+            <a href="project-wars-in-all-world.html" class="btn btn-primary"><svg width="16" height="16"><use href="#i-external"/></svg> Full write-up</a>
+            <a href="https://suadarzimanli.github.io/WarsInAllWorld/" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-external"/></svg> Open live app</a>
+            <a href="https://github.com/suadarzimanli/WarsInAllWorld" class="btn btn-outline" target="_blank" rel="noopener"><svg width="16" height="16"><use href="#i-github"/></svg> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card research-entry">
+        <div class="research-entry-media">
           <img src="./research/arcgis-python-api/thumbs/fig-dashboard.webp" srcset="./research/arcgis-python-api/thumbs/fig-dashboard.webp 960w, ./research/arcgis-python-api/thumbs/fig-dashboard-1600.webp 1600w" sizes="(min-width:1100px) 602px, calc(100vw - 42px)" alt="ArcGIS Python API Demo dashboard" loading="lazy" decoding="async"/>
           <div class="image-grad"></div>
         </div>
@@ -290,7 +290,6 @@
           </div>
         </div>
       </article>
-
     </div>
   </section>
 </main>
