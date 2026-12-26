@@ -143,7 +143,7 @@
               <li>Car traffic is about 1.5% lower on wet days, unchanged since 2012 and with no rise outside rush hours. At Hardbrücke, tram and bus passengers held steady on wet days while cycling on the same bridge fell by a quarter.</li>
               <li>The weakening is concentrated on routes with much weekend traffic, and the predictions linked to e-bikes were not supported.</li>
               <li>Cycling grew by about 80% at the long-running counters, so far more people now ride in the rain, and the number of cyclists lost on a wet day still grew.</li>
-              <li>For next-day forecasts at 19 counters, a graph neural network that uses nearby counters cut the error of "same weekday last week" by 59% when the day's weather is known (the best case), against 50% for LightGBM and 46% for a network without the graph.</li>
+              <li>For next-day forecasts at 19 counters, a graph neural network that uses nearby counters cut the error of "same weekday last week" by 59% given the observed weather of the next day (the best case), against 50% for LightGBM and 46% for a network without the graph.</li>
               <li>Companion working paper: a forecasting model trained once on 2011–2013 under-predicts wet days by about 10 percentage points a decade later, while models trained from 2014 onwards and models retrained every year do not. The tests were fixed before any model was trained.</li>
             </ul>
           </div>
